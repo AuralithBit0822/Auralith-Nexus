@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: abn-postgres
+    environment:
+      POSTGRES_DB: abn
+      POSTGRES_USER: abn
+      POSTGRES_PASSWORD: abn_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - abn_pg_data:/var/lib/postgresql/data
+volumes:
+  abn_pg_data:

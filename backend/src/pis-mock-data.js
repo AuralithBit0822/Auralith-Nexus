@@ -1,0 +1,18 @@
+const MOCK_EMPLOYEES = [
+  { employeeId: "A001", password: "Pass@1234", name: "Sita Devi Adhikari", nameNp: "सीता देवी अधिकारी", username: "sita.adhikari", designation: "Computer Operator", department: "", deptId: "LOCAL-Kathmandu-Kathmandu-10", dept: "Kathmandu Metropolitan City Ward 10 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "10", role: "admin" },
+  { employeeId: "A002", password: "Pass@1234", name: "Hari Prasad Ghimire", nameNp: "हरि प्रसाद घिमिरे", username: "hari.ghimire", designation: "Computer Operator", department: "", deptId: "LOCAL-Kathmandu-Kathmandu-3", dept: "Kathmandu Metropolitan City Ward 3 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "3", role: "admin" },
+  { employeeId: "O001", password: "Pass@1234", name: "Rajesh Sharma", nameNp: "राजेश शर्मा", username: "rajesh.sharma", designation: "Finance Officer", department: "finance", deptId: "LOCAL-Kathmandu-Kathmandu-10", dept: "Kathmandu Metropolitan City Ward 10 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "10", role: "officer" },
+  { employeeId: "O002", password: "Pass@1234", name: "Mina Thapa", nameNp: "मिना थापा", username: "mina.thapa", designation: "Co-operative Officer", department: "co-operative", deptId: "LOCAL-Kathmandu-Kathmandu-10", dept: "Kathmandu Metropolitan City Ward 10 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "10", role: "officer" },
+  { employeeId: "O003", password: "Pass@1234", name: "Krishna Aryal", nameNp: "कृष्ण अर्याल", username: "krishna.aryal", designation: "Education Officer", department: "education", deptId: "LOCAL-Kathmandu-Kathmandu-10", dept: "Kathmandu Metropolitan City Ward 10 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "10", role: "officer" },
+  { employeeId: "H001", password: "Pass@1234", name: "Dr. Laxmi Prasad Bhattarai", nameNp: "डा. लक्ष्मी प्रसाद भट्टराई", username: "laxmi.bhattarai", designation: "Chief District Officer", department: "", deptId: "LOCAL-Kathmandu-Kathmandu-10", dept: "Kathmandu Metropolitan City Ward 10 Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "10", role: "head" },
+  { employeeId: "A003", password: "Pass@1234", name: "Bishnu Maya Karki", nameNp: "विष्णु माया कार्की", username: "bishnu.karki", designation: "Computer Operator", department: "", deptId: "LOCAL-Kathmandu-Kathmandu-0", dept: "Kathmandu Metropolitan City Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "0", role: "admin" },
+  { employeeId: "O004", password: "Pass@1234", name: "Prakash Neupane", nameNp: "प्रकाश न्यौपाने", username: "prakash.neupane", designation: "General Officer", department: "finance", deptId: "LOCAL-Kathmandu-Kathmandu-0", dept: "Kathmandu Metropolitan City Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "0", role: "officer" },
+  { employeeId: "H002", password: "Pass@1234", name: "Gyanu Kumari Poudel", nameNp: "ज्ञानु कुमारी पौडेल", username: "gyanu.poudel", designation: "Chief Administrative Officer", department: "", deptId: "LOCAL-Kathmandu-Kathmandu-0", dept: "Kathmandu Metropolitan City Office, Kathmandu", province: "Bagmati Province", district: "Kathmandu", municipality: "Kathmandu", ward: "0", role: "head" },
+]
+
+const MOCK_PASSWORDS = {}
+for (const emp of MOCK_EMPLOYEES) {
+  MOCK_PASSWORDS[emp.employeeId] = emp.password
+}
+
+module.exports = { MOCK_EMPLOYEES, MOCK_PASSWORDS }

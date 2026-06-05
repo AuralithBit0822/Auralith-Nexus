@@ -1,0 +1,3178 @@
+{
+  "Koshi Province": {
+    "Bhojpur": {
+      "Aamchok": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Arun": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Bhojpur": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Hatuwagadhi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Pauwadunma": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Ramprasad Rai": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Salpasilichho": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Shadananda": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Tyamke Maiyum": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Dhankuta": {
+      "Chaubise": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Chhathar Jorpati": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Dhankuta": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mahalaxmi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Pakhribas": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Sahidbhumi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sangurigadhi": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Ilam": {
+      "Chulachuli": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Deumai": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Fakphokthum": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Ilam": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mai": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mai Jogmai": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Mangsebung": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rong": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sandakpur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Suryodaya": {
+        "wards": 14,
+        "type": "Municipality"
+      }
+    },
+    "Jhapa": {
+      "Arjundhara": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Barhadashi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Bhadrapur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Birtamod": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Buddhashanti": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Damak": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Gauradaha": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Gauriganj": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Haldibari": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Jhapa": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kachankawal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kamal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kankai": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Mechinagar": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Shivasatakshi": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Khotang": {
+      "Aishelukharka": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Barahapokhari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Diktel Rupakot Majhuwagadhi": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Diprung Chuichumma": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Halesi Tuwachung": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Jante Dhunga": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kepilasgadhi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Khotehang": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Rawabesi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sakela": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Morang": {
+      "Belbari": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Biratnagar": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Budhiganga": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Dhanpalthan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Gramthan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jahada": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kanepokhari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Katahari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kerabari": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Letang": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Miklajung": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Pathari Shanischare": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Rangeli": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ratuwamai": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Sunawarshi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sundar Haraincha": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Urlabari": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Okhaldhunga": {
+      "Champadevi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chishankhugadhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Khijidemba": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Likhu": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Manebhanjyang": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Molung": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Siddhicharan": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Sunkoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      }
+    },
+    "Panchthar": {
+      "Hilihang": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kummayak": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Miklajung": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Phalelung": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Phalgunanda": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Phidim": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Tumbewa": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Yangwarak": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Sankhuwasabha": {
+      "Bhotkhola": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Chainpur": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Chichila": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Dharmadevi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Khandbari": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Madi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Makalu": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Panchkhapan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sabhapokhari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Silichong": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Solukhumbu": {
+      "Dudhkoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Khumbu Pasanglhamu": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Likhupike": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Mahakulung": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Necha Salyan": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Solu Dudhkunda": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Sotang": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Thulung Dudhkoshi": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Sunsari": {
+      "Barahachhetra": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Barju": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bhokraha Narsingh": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Devanganj": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dharan": {
+        "wards": 20,
+        "type": "Sub-Metropolitan City"
+      },
+      "Duhabi": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Gadhi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Harinagar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Inaruwa": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Itahari": {
+        "wards": 20,
+        "type": "Sub-Metropolitan City"
+      },
+      "Koshi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Ramdhuni": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Taplejung": {
+      "Aathrai Tribeni": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Maiwakhola": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Meringden": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Mikwakhola": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Pathibhara Yangwarak": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Phaktanglung": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Phungling": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Sidingwa": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sirijangha": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Tehrathum": {
+      "Aathrai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Chhathar": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Laligurans": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Menchayayem": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Myanglung": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Phedap": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Udayapur": {
+      "Belaka": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Chaudandigadhi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Katari": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Limchungbung": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Rautamai": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tapli": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Triyuga": {
+        "wards": 16,
+        "type": "Sub-Metropolitan City"
+      },
+      "Udayapurgadhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    }
+  },
+  "Madhesh Province": {
+    "Bara": {
+      "Adarsh Kotwal": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Baragadhi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bishrampur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Devtal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jeetpursimara": {
+        "wards": 24,
+        "type": "Sub-Metropolitan City"
+      },
+      "Kalaiya": {
+        "wards": 27,
+        "type": "Metropolitan City"
+      },
+      "Karaiyamai": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Kolhabi": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Mahagadhimai": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Nijgadh": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Pacharauta": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Parwanipur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Pheta": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Prasauni": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Simraungadh": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Suwarna": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Dhanusha": {
+      "Aurahi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bateswor": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Chhireswornath": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Dhanauji": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Dhanusadham": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ganeshman Charnath": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Hansapur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Janaknandini": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Janakpur": {
+        "wards": 25,
+        "type": "Metropolitan City"
+      },
+      "Kamala": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Lakshminiya": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Mithila": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Mithila Bihari": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mukhiyapatti Musharniya": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Nagarain": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sabaila": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Shahidnagar": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Videha": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Mahottari": {
+      "Aurahi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Balawa": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Bardibas": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Bhangaha": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ekdara": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Gaushala": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Jaleswor": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Loharpatti": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Mahottari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Manra Siswa": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Matihani": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Pipra": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Ramgopalpur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Samsi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sonama": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Parsa": {
+      "Bahudarmai": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bindabasini": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Birgunj": {
+        "wards": 32,
+        "type": "Metropolitan City"
+      },
+      "Chhipaharmai": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Dhobini": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Jagarnathpur": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Jirabhawani": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Kalikamai": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Pakaha Mainpur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Parsagadhi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Patuwa Sugauli": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Pokhariya": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Sakhuwa Prasauni": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Thori": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Rautahat": {
+      "Boudhimai": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Brindaban": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Chandrapur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Dewahi Gonahi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Durga Bhagwati": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Gadhimai": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Garuda": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Gaur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Gujara": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ishnath": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Katahariya": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Madhav Narayan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Maulapur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Paroha": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Phatuwa Bijayapur": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Rajdevi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Rajpur": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Yamunamai": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Saptari": {
+      "Agnisair Krishna Savaran": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Balan-Bihul": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bishnupur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bodebarsain": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chhinnamasta": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dakneswari": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Hanumannagar Kankalini": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Kanchanrup": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Khadak": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Mahadeva": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rajbiraj": {
+        "wards": 16,
+        "type": "Sub-Metropolitan City"
+      },
+      "Rajgadh": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rupani": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Saptakoshi": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Shambhunath": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Surunga": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Tilathi Koiladi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tirhut": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Sarlahi": {
+      "Bagmati": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Balara": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Barahathawa": {
+        "wards": 18,
+        "type": "Sub-Metropolitan City"
+      },
+      "Basantapur": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bishnu": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Brahampuri": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Chakraghatta": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Chandranagar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dhankaul": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Godaita": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Haripur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Haripurwa": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Hariwan": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Ishwarpur": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Kabilasi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Kaudaidena": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Lalbandi": {
+        "wards": 17,
+        "type": "Sub-Metropolitan City"
+      },
+      "Malangwa": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Parsa": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Ramnagar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      }
+    },
+    "Siraha": {
+      "Arnama": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Aurahi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bariarpatti": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bhagwanpur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bishnupur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Dhangadhimai": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Golbazar": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Kalyanpur": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Karjanha": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Lahan": {
+        "wards": 24,
+        "type": "Sub-Metropolitan City"
+      },
+      "Laxmipur Patari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Mirchaiya": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Naraha": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Navarajpur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Sakhuwanankarkatti": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Siraha": {
+        "wards": 22,
+        "type": "Sub-Metropolitan City"
+      },
+      "Sukhipur": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    }
+  },
+  "Bagmati Province": {
+    "Bhaktapur": {
+      "Bhaktapur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Changunarayan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Madhyapur Thimi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Suryabinayak": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Chitwan": {
+      "Bharatpur": {
+        "wards": 29,
+        "type": "Metropolitan City"
+      },
+      "Ichchhakamana": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kalika": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Khairahani": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Madi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rapti": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ratnanagar": {
+        "wards": 16,
+        "type": "Sub-Metropolitan City"
+      }
+    },
+    "Dhading": {
+      "Benighat Rorang": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Dhadingbesi (Nilkantha)": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Dhunibesi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Gajuri": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Galchhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Gangajamuna": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jwalamukhi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Khaniyabas": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Netrawati Dabjong": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Ruby Valley": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Siddhalek": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Thakre": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Tripurasundari": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Dolakha": {
+      "Baiteshwor": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Bhimeswor": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bigu": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Gaurishankar": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Jiri": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Kalinchok": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Melung": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sailung": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tamakoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      }
+    },
+    "Kathmandu": {
+      "Budhanilakantha": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Chandragiri": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Dakshinkali": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Gokarneshwar": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Kageshwari-Manohara": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Kathmandu": {
+        "wards": 32,
+        "type": "Metropolitan City"
+      },
+      "Kirtipur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Nagarjun": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Shankharapur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Tarakeshwar": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Tokha": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Kavrepalanchok": {
+      "Banepa": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Bethanchowk": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bhumlu": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chauri Deurali": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Dhulikhel": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Khanikhola": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Mahabharat": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Mandan Deupur": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Namobuddha": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Panchkhal": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Paunauti": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Roshi": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Temal": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Lalitpur": {
+      "Bagmati": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Godawari": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Konjyosom": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Lalitpur": {
+        "wards": 29,
+        "type": "Metropolitan City"
+      },
+      "Mahalaxmi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mahankal": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Makwanpur": {
+      "Bagmati": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bailas": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Bakaiya": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Bhimfedi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Hetauda": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Indrasarowar": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Makwanpurgadhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Manahari": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Raksirang": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Thaha": {
+        "wards": 12,
+        "type": "Municipality"
+      }
+    },
+    "Nuwakot": {
+      "Belkotgadhi": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Bidur": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Dupcheshwar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kakani": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Kispang": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Likhu": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Myagang": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Panchakanya": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Shivapuri": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Suryagadhi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Tadi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Tarkeshwar": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Ramechhap": {
+      "Doramba": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Gokulganga": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Khandadevi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Likhu Tamakoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Manthali": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Ramechhap": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sunapati": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Umakunda": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      }
+    },
+    "Rasuwa": {
+      "Dhunche (Gosaikunda)": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kalika": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Naukunda": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Parbatikunda": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Uttargaya": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Sindhuli": {
+      "Dudhauli": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Ghyanglekh": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Golanjor": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Hariharpurgadhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Kamalamai": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Marin": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Phikkal": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sunkoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tinpatan": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Sindhupalchok": {
+      "Balephi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Barhabise": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bhotekoshi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Chautara Sangachokgadhi": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Helambu": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Indrawati": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Jugal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Lisankhu Pakhar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Melamchi": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Panchpokhari Thangpal": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Sunkoshi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tripurasundari": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    }
+  },
+  "Gandaki Province": {
+    "Baglung": {
+      "Badigad": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Baglung": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Bareng": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Dhorpatan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Galkot": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Jaimini": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Kanthekhola": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Nisikhola": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tamankhola": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Tarakhola": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Gorkha": {
+      "Ajirkot": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Arughat": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Barpak Sulikot": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Bhimsen Thapa": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Chumanubri": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dharche": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Gandaki": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Gorkha": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Palungtar": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Shahid Lakhan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Siranchok": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Kaski": {
+      "Annapurna": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Machhapuchchhre": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Madi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Pokhara": {
+        "wards": 33,
+        "type": "Metropolitan City"
+      },
+      "Rupa": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      }
+    },
+    "Lamjung": {
+      "Besishahar": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Dordi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Dudhpokhari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kwholasothar": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Madhya Nepal": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Marsyangdi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Rainas": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Sundarbazar": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Manang": {
+      "Chame": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Manang Ngisyang": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Narpa Bhumi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Nason": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Mustang": {
+      "Baragung Muktichhetra": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Gharpajhong": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Lo-Ghekar Damodarkunda": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Lomanthang": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Thasang": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Myagdi": {
+      "Annapurna": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Beni": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Dhaulagiri": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Malika": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Mangala": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Raghuganga": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Nawalpur": {
+      "Baudikali": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Binayi Tribeni": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Bulingtar": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Devchuli": {
+        "wards": 17,
+        "type": "Sub-Metropolitan City"
+      },
+      "Gaidakot": {
+        "wards": 18,
+        "type": "Sub-Metropolitan City"
+      },
+      "Hupsekot": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kawasoti": {
+        "wards": 17,
+        "type": "Sub-Metropolitan City"
+      },
+      "Madhyabindu": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      }
+    },
+    "Parbat": {
+      "Bihadi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Jaljala": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Kushma": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Mahashila": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Modi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Paiyun": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Phalebas": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Syangja": {
+      "Aandhikhola": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Arjun Chaupari": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bhirkot": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Biruwa": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Chapakot": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Galyang": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Gharikhola": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Harinas": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kaligandaki": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Phedikhola": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Putalibazar": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Waling": {
+        "wards": 14,
+        "type": "Municipality"
+      }
+    },
+    "Tanahun": {
+      "Anbu Khaireni": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bandipur": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bhanu": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Bhimad": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Devghat": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Ghiring": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Myagde": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Rishiring": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Shuklagandaki": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Vyas": {
+        "wards": 14,
+        "type": "Municipality"
+      }
+    }
+  },
+  "Lumbini Province": {
+    "Arghakhanchi": {
+      "Bhumikasthan": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chhatradev": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Malarani": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Panini": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Sandhikharka": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Sitganga": {
+        "wards": 14,
+        "type": "Municipality"
+      }
+    },
+    "Banke": {
+      "Baijanath": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Duduwa": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Janaki": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Khajura": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Kohalpur": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Narainapur": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Nepalgunj": {
+        "wards": 23,
+        "type": "Sub-Metropolitan City"
+      },
+      "Rapti Sonari": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Bardiya": {
+      "Badhaiyatal": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bansgadhi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Barbardiya": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Geruwa": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Gulariya": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Madhuwan": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Rajapur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Thakurbaba": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Dang": {
+      "Babai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Banglachuli": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Dangisharan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Gadhawa": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Ghorahi": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Lamahi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Rajpur": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Rapti": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Shantinagar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tulsipur": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      }
+    },
+    "Gulmi": {
+      "Chandrakot": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Chhatrakot": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Dhurkot": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Gulmi Durbar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Isma": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kaligandaki": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Madane": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Malika": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Musikot": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Resunga": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Ruru": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Satyawati": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Kapilvastu": {
+      "Banganga": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Bijaynagar": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Buddhabhumi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Krishnanagar": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Maharajganj": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Mayadevi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Shivaraj": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Suddhodhan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Taulihawa (Kapilvastu)": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Yashodhara": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Parasi": {
+      "Bardaghat": {
+        "wards": 16,
+        "type": "Sub-Metropolitan City"
+      },
+      "Palhinandan": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Pratappur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ramgram": {
+        "wards": 18,
+        "type": "Sub-Metropolitan City"
+      },
+      "Sarawal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sunawal": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Susta": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Palpa": {
+      "Bagnaskali": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Mathagadhi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Nisdi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Purbakhola": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rainadevi Chhahara": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Rampur": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Ribdikot": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tansen": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Tinau": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Pyuthan": {
+      "Airawati": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Gaumukhi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jhimruk": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Mallarani": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Mandavi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Naubahini": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Pyuthan": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Sarumarani": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sworgadwari": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Rolpa": {
+      "Gangadev": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Lumbini": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Paribartan": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rolpa": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Runtigadhi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sunchhari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sunil Smriti": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Thawang": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Triveni": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Rukum East": {
+      "Bhume": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Putha Uttarganga": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Sisne": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Rupandehi": {
+      "Butwal": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Devdaha": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Gaidahawa": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Kanchan": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Kotahimai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Lumbini Sanskritik": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Marchawari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Mayadevi": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Omsatiya": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Rohini": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sainamaina": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Sammarimai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Siddharthanagar": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Siyari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Suddhodhan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tilottama": {
+        "wards": 17,
+        "type": "Sub-Metropolitan City"
+      }
+    }
+  },
+  "Karnali Province": {
+    "Dailekh": {
+      "Aathbis": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bhagawatimai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Bhairabi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Chamunda Bindrasaini": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Dullu": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Dungeshwar": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Gurans": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Mahabu": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Narayan": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Naumule": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Thantikandh": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Dolpa": {
+      "Chharka Tangsong": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Dolpo Buddha": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Dunai (Thuli Bheri)": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Jagadulla": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kaike": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Mudkechula": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Shey Phoksundo": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Tripurasundari": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Humla": {
+      "Adanchuli": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Chankheli": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kharpunath": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Namkha": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sarkegad": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Simikot": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tajakot": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      }
+    },
+    "Jajarkot": {
+      "Barekot": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Chhedagad": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Junichande": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Khalanga (Bheri)": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Kushe": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Nalgad": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Shivalaya": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Jumla": {
+      "Chandannath": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Guthichaur": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Hima": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kanakasundari": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Patarasi": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sinja": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Tatopani": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tila": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Kalikot": {
+      "Mahawai": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Manma (Khandachakra)": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Narharinath": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Pachaljharana": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Palata": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Raskot": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sanni Triveni": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Shubha Kalika": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Tilagupha": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Mugu": {
+      "Gamgadhi (Chhayanath Rara)": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Khatyad": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Mugum Karmarong": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Soru": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Rukum West": {
+      "Aathabiskot": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Banfikot": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chaurjahari": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Musikot": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Sani Bheri": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Triveni": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Salyan": {
+      "Bagchaur": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Bangad Kupinde": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Chatreshwari": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Darma": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kalimati": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kapurkot": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Kumakh": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Shaarda": {
+        "wards": 15,
+        "type": "Sub-Metropolitan City"
+      },
+      "Siddha Kumakh": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Triveni": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Surkhet": {
+      "Barahatal": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Bheriganga": {
+        "wards": 13,
+        "type": "Municipality"
+      },
+      "Birendranagar": {
+        "wards": 16,
+        "type": "Sub-Metropolitan City"
+      },
+      "Chaukune": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Chingad": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Gurbhakot": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Lekbeshi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Panchapuri": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Simta": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    }
+  },
+  "Sudurpashchim Province": {
+    "Achham": {
+      "Bannigadhi Jayagadh": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Chaurpati": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dhakari": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Kamalbazar": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mangalsen": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Mellekh": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Panchadewal Binayak": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Ramaroshan": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sanphebagar": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Turmakhand": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Baitadi": {
+      "Dasharathchand": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Dilasaini": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dogadakedar": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Melauli": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Pancheshwar": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Patan": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Puchaudi": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Shivanath": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Sigas": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Sunarya": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      }
+    },
+    "Bajhang": {
+      "Bitthadchir": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Bungal": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Chhabispathivera": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Durgathali": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jaya Prithvi": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Kedarsyun": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Khaptadchanna": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Masta": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Saipal": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Surma": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Talkot": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Thalara": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Bajura": {
+      "Badimalika": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Budhiganga": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Budhinanda": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Gaumul": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Himali": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Jagannath": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Khaptad Chhededaha": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Swami Kartik Khapar": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Triveni": {
+        "wards": 10,
+        "type": "Municipality"
+      }
+    },
+    "Dadeldhura": {
+      "Ajayameru": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Alital": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Amargadhi": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Bhageshwar": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Ganyapadhura": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Navadurga": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Parashuram": {
+        "wards": 12,
+        "type": "Municipality"
+      }
+    },
+    "Darchula": {
+      "Apihimal": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Duhun": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Lekam": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Mahakali": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Malikarjun": {
+        "wards": 8,
+        "type": "Rural Municipality"
+      },
+      "Marma": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Naugad": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Shailyashikhar": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Vyans": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      }
+    },
+    "Doti": {
+      "Adarsha": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Badikedar": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bhogtan-Phutsil": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Dipayal Silgadhi": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Jorayal": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "K.I. Singh": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Purbichowki": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Sayal": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Shikhar": {
+        "wards": 11,
+        "type": "Municipality"
+      }
+    },
+    "Kailali": {
+      "Bardagoriya": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Bhajani": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Chure": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Dhangadhi": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Gauriganga": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Ghodaghodi": {
+        "wards": 12,
+        "type": "Municipality"
+      },
+      "Godawari": {
+        "wards": 14,
+        "type": "Municipality"
+      },
+      "Janaki": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Joshipur": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Kailari": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Lamki Chuha": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Mohanyal": {
+        "wards": 7,
+        "type": "Rural Municipality"
+      },
+      "Tikapur": {
+        "wards": 9,
+        "type": "Municipality"
+      }
+    },
+    "Kanchanpur": {
+      "Bedkot": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Belauri": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Beldandi": {
+        "wards": 5,
+        "type": "Rural Municipality"
+      },
+      "Bhimdatta": {
+        "wards": 19,
+        "type": "Sub-Metropolitan City"
+      },
+      "Dodhara Chandani": {
+        "wards": 10,
+        "type": "Municipality"
+      },
+      "Krishnapur": {
+        "wards": 9,
+        "type": "Municipality"
+      },
+      "Laljhadi": {
+        "wards": 6,
+        "type": "Rural Municipality"
+      },
+      "Punarbas": {
+        "wards": 11,
+        "type": "Municipality"
+      },
+      "Shuklaphanta": {
+        "wards": 12,
+        "type": "Municipality"
+      }
+    }
+  }
+}
